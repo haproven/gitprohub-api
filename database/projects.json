@@ -1,28 +1,6 @@
 [
   {
     "protocol": "GitProHub",
-    "id": "gitprohub-api",
-    "name": "GitProHub API",
-    "owner": "haproven",
-    "repository": "gitprohub-api",
-    "commit": "145bd3307c17296af93d883b8ef0b6793311cff0",
-    "url": "https://github.com/haproven/gitprohub-api",
-    "status": "verified",
-    "updatedAt": "2026-11-27T08:54:14.366Z"
-  },
-  {
-    "protocol": "GitProHub",
-    "id": "gitprohub-test",
-    "name": "GitProHub Test",
-    "owner": "haproven",
-    "repository": "gitprohub-test",
-    "commit": "6c72fc09a0e5ce4f8fd58f6951078c17bd7469a7",
-    "url": "https://github.com/haproven/gitprohub-test",
-    "status": "verified",
-    "updatedAt": "2026-11-27T08:54:15.597Z"
-  },
-  {
-    "protocol": "GitProHub",
     "id": "haproAPI",
     "name": "haproAPI",
     "owner": "haproven",
@@ -30,7 +8,7 @@
     "commit": "798bb3a1091860daa0cbc5a5b154d6a9753d113d",
     "url": "https://github.com/haproven/haproAPI",
     "status": "verified",
-    "updatedAt": "2026-11-27T08:54:21.759Z"
+    "updatedAt": "2026-11-28T07:37:11.333Z"
   },
   {
     "protocol": "GitProHub",
@@ -41,7 +19,7 @@
     "commit": "c935bf5fa61908ceb06a94b264a8ac816fc1f4d2",
     "url": "https://github.com/haproven/HaproID",
     "status": "verified",
-    "updatedAt": "2026-11-27T08:54:26.119Z"
+    "updatedAt": "2026-11-28T07:37:12.088Z"
   },
   {
     "protocol": "GitProHub",
@@ -52,7 +30,7 @@
     "commit": "456e389c22eabf11e00dc04131a8a19ca535b3a9",
     "url": "https://github.com/haproven/haproven",
     "status": "verified",
-    "updatedAt": "2026-11-27T08:54:32.740Z"
+    "updatedAt": "2026-11-28T07:37:15.152Z"
   },
   {
     "protocol": "GitProHub",
@@ -63,7 +41,7 @@
     "commit": "86ec6f9384f842b0327f094c6e869307792db175",
     "url": "https://github.com/haproven/Haproven-Team-Hub",
     "status": "verified",
-    "updatedAt": "2026-11-27T08:54:35.074Z"
+    "updatedAt": "2026-11-28T07:37:16.712Z"
   },
   {
     "protocol": "GitProHub",
@@ -74,7 +52,7 @@
     "commit": "4d5b096c9d4f724c08ab0f33356f39d1629cba13",
     "url": "https://github.com/haproven/pro-susheel-01",
     "status": "verified",
-    "updatedAt": "2026-11-27T08:54:41.993Z"
+    "updatedAt": "2026-11-28T07:37:19.020Z"
   },
   {
     "protocol": "GitProHub",
@@ -85,7 +63,7 @@
     "commit": "474c7251830659d2777045c6a3fc106dcc67d2eb",
     "url": "https://github.com/haproven/TeamTrack",
     "status": "verified",
-    "updatedAt": "2026-11-27T08:54:43.264Z"
+    "updatedAt": "2026-11-28T07:37:19.768Z"
   },
   {
     "name": "Vishnupur-SMR",
@@ -96,7 +74,29 @@
     "commit": "b754f3333d63b44ed74d51b090cea673a244130b",
     "url": "https://github.com/haproven/vishnupur-smr",
     "status": "verified",
-    "updatedAt": "2026-11-27T08:54:44.380Z"
+    "updatedAt": "2026-11-28T07:37:20.546Z"
+  },
+  {
+    "protocol": "GitProHub",
+    "id": "gitprohub-api",
+    "name": "GitProHub API",
+    "owner": "haproven",
+    "repository": "gitprohub-api",
+    "commit": "1b1e8d21f9fd0b6bbb7f0c7bf3a6a9a237af5c33",
+    "url": "https://github.com/haproven/gitprohub-api",
+    "status": "verified",
+    "updatedAt": "2026-11-28T07:37:07.978Z"
+  },
+  {
+    "protocol": "GitProHub",
+    "id": "gitprohub-test",
+    "name": "GitProHub Test",
+    "owner": "haproven",
+    "repository": "gitprohub-test",
+    "commit": "6c72fc09a0e5ce4f8fd58f6951078c17bd7469a7",
+    "url": "https://github.com/haproven/gitprohub-test",
+    "status": "verified",
+    "updatedAt": "2026-11-28T07:37:09.133Z"
   },
   {
     "protocol": "GitProHub",
@@ -107,7 +107,7 @@
     "commit": "430a26a34716784975aad1754a014f6a2207de84",
     "url": "https://github.com/codersusheel/Codersusheel",
     "status": "verified",
-    "updatedAt": "2026-11-27T08:54:54.680Z"
+    "updatedAt": "2026-11-28T07:37:26.080Z"
   },
   {
     "protocol": "GitProHub",
@@ -118,6 +118,6 @@
     "commit": "cea545a76937fb7137894af1abe3b1ee0b034480",
     "url": "https://github.com/codersusheel/gitprohub-submit-test",
     "status": "verified",
-    "updatedAt": "2026-11-27T08:55:09.358Z"
+    "updatedAt": "2026-11-28T07:37:32.145Z"
   }
 ]
